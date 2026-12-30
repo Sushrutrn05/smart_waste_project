@@ -24,3 +24,9 @@ playwright-report/
 /backups/
 *.dump
 *.backup
+
+.venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+*.pyc

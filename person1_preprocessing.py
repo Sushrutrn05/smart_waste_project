@@ -8,7 +8,8 @@ def generate_synthetic_bin_data(num_bins=20, days=30, seed=42):
     date_range = pd.date_range(end=pd.Timestamp.now(), periods=days * 24, freq="h")
 
     data = []
-    base_lat, base_lon = 28.5355, 77.3910
+    # Rajarajeshwari Nagar (RR Nagar), Bengaluru - demonstration coordinates
+    base_lat, base_lon = 12.9249, 77.5195
 
     for bin_id in range(1, num_bins + 1):
         lat = base_lat + np.random.uniform(-0.05, 0.05)
